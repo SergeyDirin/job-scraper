@@ -222,21 +222,6 @@ docker-compose logs -f
 docker-compose down
 ```
 
-## 📁 Project Structure
-
-```
-job-scraper/
-├── server.js              # Express API server
-├── scraper.js             # Upwork scraping class
-├── package.json           # Dependencies and scripts
-├── Dockerfile             # Docker image
-├── docker-compose.yml     # Docker Compose configuration
-├── .dockerignore          # Docker exclusions
-├── deploy.sh              # Deployment script
-├── README.md              # Documentation
-└── DEPLOYMENT.md          # Deployment guide
-```
-
 ## 🐛 Debugging
 
 ### View logs
